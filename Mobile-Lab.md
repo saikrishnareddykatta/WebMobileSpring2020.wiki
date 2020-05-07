@@ -145,5 +145,26 @@ User have to Sign up using either Email ID or phone number. After sign up proces
 ![](https://github.com/saikrishnareddykatta/WebMobileSpring2020/blob/master/Mobile%20Lab/Reach%20Documentation/Options%20Tab.png)
 ### Options Tab for finding friends, Creating a group, Settings and Logout
 
+### Firebase:
+
+![](https://github.com/saikrishnareddykatta/WebMobileSpring2020/blob/master/Mobile%20Lab/Reach%20Documentation/Users%20Authentication%20in%20Firebase.PNG)
+### Users in Authentication Console of Firebase
+
+![](https://github.com/saikrishnareddykatta/WebMobileSpring2020/blob/master/Mobile%20Lab/Reach%20Documentation/Sign%20In%20Method%20Authentication%20in%20Firebase.PNG)
+### Sign-in methods in Authentication Console of Firebase
+
+### Conclusion: 
+An android chat application is created with features like sign up, sign in, sending requests, accepting requests, and sending messages personally and in groups and logging out from the application.
+
+### References:
+* https://developer.&roid.com/guide/
+* https://youtu.be/gPqJcPtN18I
+
+### TEAM NUMBER 4:
+1. RAJASHEKAR REDDY VEMULA - CLASS ID: 25
+1. KOUSHIK REDDY SAMA - CLASS ID: 21
+1. SAI KRISHNA REDDY KATTA - CLASS ID: 14
+
+
 
 
