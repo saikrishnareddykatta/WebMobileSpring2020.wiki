@@ -142,6 +142,8 @@ User have to Sign up using either Email ID or phone number. After sign up proces
 ![](https://github.com/saikrishnareddykatta/WebMobileSpring2020/blob/master/Mobile%20Lab/Reach%20Documentation/Group%20chats%20in%20user%20test2.png)
 ### Group Chat in the group named “chilax”
 
+![](https://github.com/saikrishnareddykatta/WebMobileSpring2020/blob/master/Mobile%20Lab/Reach%20Documentation/Options%20Tab.png)
+### Options Tab for finding friends, Creating a group, Settings and Logout
 
 
 
